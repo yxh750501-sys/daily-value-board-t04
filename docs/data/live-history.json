@@ -15,12 +15,12 @@
     },
     {
       "signal_id": "seoul-temperature-2m",
-      "normalized_value": 0.2,
+      "normalized_value": -0.2,
       "unit": "°C",
       "source_name": "Open-Meteo · 서울 2m 기온",
       "source_url": "https://api.open-meteo.com/v1/forecast?latitude=37.5665&longitude=126.9780&current=temperature_2m&timezone=Asia%2FSeoul&forecast_days=1",
-      "source_time": "2026-12-17T19:30:00.000Z",
-      "fetched_at": "2026-12-17T19:41:52.546Z",
+      "source_time": "2026-12-17T19:45:00.000Z",
+      "fetched_at": "2026-12-17T19:57:15.125Z",
       "record_timezone": "Asia/Seoul",
       "record_date": "2026-12-18"
     }
@@ -42,9 +42,9 @@
     "2026-12-18": {
       "timezone": "Asia/Seoul",
       "current": {
-        "time": "2026-12-18T04:30",
+        "time": "2026-12-18T04:45",
         "interval": 900,
-        "temperature_2m": 0.2
+        "temperature_2m": -0.2
       },
       "current_units": {
         "time": "iso8601",
