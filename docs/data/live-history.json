@@ -4,17 +4,6 @@
   "readings": [
     {
       "signal_id": "seoul-temperature-2m",
-      "normalized_value": -11.8,
-      "unit": "°C",
-      "source_name": "Open-Meteo · 서울 2m 기온",
-      "source_url": "https://api.open-meteo.com/v1/forecast?latitude=37.5665&longitude=126.9780&current=temperature_2m&timezone=Asia%2FSeoul&forecast_days=1",
-      "source_time": "2026-12-26T19:30:00.000Z",
-      "fetched_at": "2026-12-26T19:41:52.296Z",
-      "record_timezone": "Asia/Seoul",
-      "record_date": "2026-12-27"
-    },
-    {
-      "signal_id": "seoul-temperature-2m",
       "normalized_value": 0.4,
       "unit": "°C",
       "source_name": "Open-Meteo · 서울 2m 기온",
@@ -23,15 +12,26 @@
       "fetched_at": "2026-12-27T19:59:47.172Z",
       "record_timezone": "Asia/Seoul",
       "record_date": "2026-12-28"
+    },
+    {
+      "signal_id": "seoul-temperature-2m",
+      "normalized_value": -4.8,
+      "unit": "°C",
+      "source_name": "Open-Meteo · 서울 2m 기온",
+      "source_url": "https://api.open-meteo.com/v1/forecast?latitude=37.5665&longitude=126.9780&current=temperature_2m&timezone=Asia%2FSeoul&forecast_days=1",
+      "source_time": "2026-12-29T00:00:00.000Z",
+      "fetched_at": "2026-12-29T00:09:37.359Z",
+      "record_timezone": "Asia/Seoul",
+      "record_date": "2026-12-29"
     }
   ],
   "raw_by_date": {
-    "2026-12-27": {
+    "2026-12-28": {
       "timezone": "Asia/Seoul",
       "current": {
-        "time": "2026-12-27T04:30",
+        "time": "2026-12-28T04:45",
         "interval": 900,
-        "temperature_2m": -11.8
+        "temperature_2m": 0.4
       },
       "current_units": {
         "time": "iso8601",
@@ -39,12 +39,12 @@
         "temperature_2m": "°C"
       }
     },
-    "2026-12-28": {
+    "2026-12-29": {
       "timezone": "Asia/Seoul",
       "current": {
-        "time": "2026-12-28T04:45",
+        "time": "2026-12-29T09:00",
         "interval": 900,
-        "temperature_2m": 0.4
+        "temperature_2m": -4.8
       },
       "current_units": {
         "time": "iso8601",
