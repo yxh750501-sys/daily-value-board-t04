@@ -4,17 +4,6 @@
   "readings": [
     {
       "signal_id": "seoul-temperature-2m",
-      "normalized_value": -1.6,
-      "unit": "°C",
-      "source_name": "Open-Meteo · 서울 2m 기온",
-      "source_url": "https://api.open-meteo.com/v1/forecast?latitude=37.5665&longitude=126.9780&current=temperature_2m&timezone=Asia%2FSeoul&forecast_days=1",
-      "source_time": "2026-12-30T23:30:00.000Z",
-      "fetched_at": "2026-12-30T23:39:04.063Z",
-      "record_timezone": "Asia/Seoul",
-      "record_date": "2026-12-31"
-    },
-    {
-      "signal_id": "seoul-temperature-2m",
       "normalized_value": -12.4,
       "unit": "°C",
       "source_name": "Open-Meteo · 서울 2m 기온",
@@ -23,15 +12,26 @@
       "fetched_at": "2026-12-31T21:31:24.081Z",
       "record_timezone": "Asia/Seoul",
       "record_date": "2027-01-01"
+    },
+    {
+      "signal_id": "seoul-temperature-2m",
+      "normalized_value": -8.9,
+      "unit": "°C",
+      "source_name": "Open-Meteo · 서울 2m 기온",
+      "source_url": "https://api.open-meteo.com/v1/forecast?latitude=37.5665&longitude=126.9780&current=temperature_2m&timezone=Asia%2FSeoul&forecast_days=1",
+      "source_time": "2027-01-01T21:30:00.000Z",
+      "fetched_at": "2027-01-01T21:40:19.016Z",
+      "record_timezone": "Asia/Seoul",
+      "record_date": "2027-01-02"
     }
   ],
   "raw_by_date": {
-    "2026-12-31": {
+    "2027-01-01": {
       "timezone": "Asia/Seoul",
       "current": {
-        "time": "2026-12-31T08:30",
+        "time": "2027-01-01T06:30",
         "interval": 900,
-        "temperature_2m": -1.6
+        "temperature_2m": -12.4
       },
       "current_units": {
         "time": "iso8601",
@@ -39,12 +39,12 @@
         "temperature_2m": "°C"
       }
     },
-    "2027-01-01": {
+    "2027-01-02": {
       "timezone": "Asia/Seoul",
       "current": {
-        "time": "2027-01-01T06:30",
+        "time": "2027-01-02T06:30",
         "interval": 900,
-        "temperature_2m": -12.4
+        "temperature_2m": -8.9
       },
       "current_units": {
         "time": "iso8601",
